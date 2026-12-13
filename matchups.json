@@ -1,0 +1,1521 @@
+{
+  "patch": "16.24.1",
+  "generatedAtUtc": "2026-12-13T23:00:51.588827+00:00",
+  "source": "ddragon",
+  "champions": {
+    "Aatrox": {
+      "id": 266,
+      "name": "Aatrox",
+      "tags": [
+        "Fighter"
+      ],
+      "roles": {}
+    },
+    "Ahri": {
+      "id": 103,
+      "name": "Ahri",
+      "tags": [
+        "Mage",
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Akali": {
+      "id": 84,
+      "name": "Akali",
+      "tags": [
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Akshan": {
+      "id": 166,
+      "name": "Akshan",
+      "tags": [
+        "Marksman",
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Alistar": {
+      "id": 12,
+      "name": "Alistar",
+      "tags": [
+        "Tank",
+        "Support"
+      ],
+      "roles": {}
+    },
+    "Ambessa": {
+      "id": 799,
+      "name": "Ambessa",
+      "tags": [
+        "Fighter",
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Amumu": {
+      "id": 32,
+      "name": "Amumu",
+      "tags": [
+        "Tank",
+        "Support"
+      ],
+      "roles": {}
+    },
+    "Anivia": {
+      "id": 34,
+      "name": "Anivia",
+      "tags": [
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Annie": {
+      "id": 1,
+      "name": "Annie",
+      "tags": [
+        "Mage",
+        "Support"
+      ],
+      "roles": {}
+    },
+    "Aphelios": {
+      "id": 523,
+      "name": "Aphelios",
+      "tags": [
+        "Marksman"
+      ],
+      "roles": {}
+    },
+    "Ashe": {
+      "id": 22,
+      "name": "Ashe",
+      "tags": [
+        "Marksman",
+        "Support"
+      ],
+      "roles": {}
+    },
+    "AurelionSol": {
+      "id": 136,
+      "name": "Aurelion Sol",
+      "tags": [
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Aurora": {
+      "id": 893,
+      "name": "Aurora",
+      "tags": [
+        "Mage",
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Azir": {
+      "id": 268,
+      "name": "Azir",
+      "tags": [
+        "Mage",
+        "Marksman"
+      ],
+      "roles": {}
+    },
+    "Bard": {
+      "id": 432,
+      "name": "Bard",
+      "tags": [
+        "Support",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Belveth": {
+      "id": 200,
+      "name": "Bel'Veth",
+      "tags": [
+        "Fighter"
+      ],
+      "roles": {}
+    },
+    "Blitzcrank": {
+      "id": 53,
+      "name": "Blitzcrank",
+      "tags": [
+        "Tank",
+        "Support"
+      ],
+      "roles": {}
+    },
+    "Brand": {
+      "id": 63,
+      "name": "Brand",
+      "tags": [
+        "Mage",
+        "Support"
+      ],
+      "roles": {}
+    },
+    "Braum": {
+      "id": 201,
+      "name": "Braum",
+      "tags": [
+        "Tank",
+        "Support"
+      ],
+      "roles": {}
+    },
+    "Briar": {
+      "id": 233,
+      "name": "Briar",
+      "tags": [
+        "Fighter",
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Caitlyn": {
+      "id": 51,
+      "name": "Caitlyn",
+      "tags": [
+        "Marksman"
+      ],
+      "roles": {}
+    },
+    "Camille": {
+      "id": 164,
+      "name": "Camille",
+      "tags": [
+        "Fighter",
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Cassiopeia": {
+      "id": 69,
+      "name": "Cassiopeia",
+      "tags": [
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Chogath": {
+      "id": 31,
+      "name": "Cho'Gath",
+      "tags": [
+        "Tank",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Corki": {
+      "id": 42,
+      "name": "Corki",
+      "tags": [
+        "Marksman",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Darius": {
+      "id": 122,
+      "name": "Darius",
+      "tags": [
+        "Fighter",
+        "Tank"
+      ],
+      "roles": {}
+    },
+    "Diana": {
+      "id": 131,
+      "name": "Diana",
+      "tags": [
+        "Fighter",
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Draven": {
+      "id": 119,
+      "name": "Draven",
+      "tags": [
+        "Marksman"
+      ],
+      "roles": {}
+    },
+    "DrMundo": {
+      "id": 36,
+      "name": "Dr. Mundo",
+      "tags": [
+        "Tank",
+        "Fighter"
+      ],
+      "roles": {}
+    },
+    "Ekko": {
+      "id": 245,
+      "name": "Ekko",
+      "tags": [
+        "Assassin",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Elise": {
+      "id": 60,
+      "name": "Elise",
+      "tags": [
+        "Assassin",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Evelynn": {
+      "id": 28,
+      "name": "Evelynn",
+      "tags": [
+        "Assassin",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Ezreal": {
+      "id": 81,
+      "name": "Ezreal",
+      "tags": [
+        "Marksman",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Fiddlesticks": {
+      "id": 9,
+      "name": "Fiddlesticks",
+      "tags": [
+        "Mage",
+        "Support"
+      ],
+      "roles": {}
+    },
+    "Fiora": {
+      "id": 114,
+      "name": "Fiora",
+      "tags": [
+        "Fighter",
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Fizz": {
+      "id": 105,
+      "name": "Fizz",
+      "tags": [
+        "Assassin",
+        "Fighter"
+      ],
+      "roles": {}
+    },
+    "Galio": {
+      "id": 3,
+      "name": "Galio",
+      "tags": [
+        "Tank",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Gangplank": {
+      "id": 41,
+      "name": "Gangplank",
+      "tags": [
+        "Fighter"
+      ],
+      "roles": {}
+    },
+    "Garen": {
+      "id": 86,
+      "name": "Garen",
+      "tags": [
+        "Fighter",
+        "Tank"
+      ],
+      "roles": {}
+    },
+    "Gnar": {
+      "id": 150,
+      "name": "Gnar",
+      "tags": [
+        "Fighter",
+        "Tank"
+      ],
+      "roles": {}
+    },
+    "Gragas": {
+      "id": 79,
+      "name": "Gragas",
+      "tags": [
+        "Fighter",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Graves": {
+      "id": 104,
+      "name": "Graves",
+      "tags": [
+        "Marksman"
+      ],
+      "roles": {}
+    },
+    "Gwen": {
+      "id": 887,
+      "name": "Gwen",
+      "tags": [
+        "Fighter"
+      ],
+      "roles": {}
+    },
+    "Hecarim": {
+      "id": 120,
+      "name": "Hecarim",
+      "tags": [
+        "Fighter",
+        "Tank"
+      ],
+      "roles": {}
+    },
+    "Heimerdinger": {
+      "id": 74,
+      "name": "Heimerdinger",
+      "tags": [
+        "Mage",
+        "Support"
+      ],
+      "roles": {}
+    },
+    "Hwei": {
+      "id": 910,
+      "name": "Hwei",
+      "tags": [
+        "Mage",
+        "Support"
+      ],
+      "roles": {}
+    },
+    "Illaoi": {
+      "id": 420,
+      "name": "Illaoi",
+      "tags": [
+        "Fighter",
+        "Tank"
+      ],
+      "roles": {}
+    },
+    "Irelia": {
+      "id": 39,
+      "name": "Irelia",
+      "tags": [
+        "Fighter",
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Ivern": {
+      "id": 427,
+      "name": "Ivern",
+      "tags": [
+        "Support",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Janna": {
+      "id": 40,
+      "name": "Janna",
+      "tags": [
+        "Support",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "JarvanIV": {
+      "id": 59,
+      "name": "Jarvan IV",
+      "tags": [
+        "Fighter",
+        "Tank"
+      ],
+      "roles": {}
+    },
+    "Jax": {
+      "id": 24,
+      "name": "Jax",
+      "tags": [
+        "Fighter"
+      ],
+      "roles": {}
+    },
+    "Jayce": {
+      "id": 126,
+      "name": "Jayce",
+      "tags": [
+        "Fighter",
+        "Marksman"
+      ],
+      "roles": {}
+    },
+    "Jhin": {
+      "id": 202,
+      "name": "Jhin",
+      "tags": [
+        "Marksman",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Jinx": {
+      "id": 222,
+      "name": "Jinx",
+      "tags": [
+        "Marksman"
+      ],
+      "roles": {}
+    },
+    "Kaisa": {
+      "id": 145,
+      "name": "Kai'Sa",
+      "tags": [
+        "Marksman",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Kalista": {
+      "id": 429,
+      "name": "Kalista",
+      "tags": [
+        "Marksman"
+      ],
+      "roles": {}
+    },
+    "Karma": {
+      "id": 43,
+      "name": "Karma",
+      "tags": [
+        "Mage",
+        "Support"
+      ],
+      "roles": {}
+    },
+    "Karthus": {
+      "id": 30,
+      "name": "Karthus",
+      "tags": [
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Kassadin": {
+      "id": 38,
+      "name": "Kassadin",
+      "tags": [
+        "Assassin",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Katarina": {
+      "id": 55,
+      "name": "Katarina",
+      "tags": [
+        "Assassin",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Kayle": {
+      "id": 10,
+      "name": "Kayle",
+      "tags": [
+        "Marksman",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Kayn": {
+      "id": 141,
+      "name": "Kayn",
+      "tags": [
+        "Fighter",
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Kennen": {
+      "id": 85,
+      "name": "Kennen",
+      "tags": [
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Khazix": {
+      "id": 121,
+      "name": "Kha'Zix",
+      "tags": [
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Kindred": {
+      "id": 203,
+      "name": "Kindred",
+      "tags": [
+        "Marksman"
+      ],
+      "roles": {}
+    },
+    "Kled": {
+      "id": 240,
+      "name": "Kled",
+      "tags": [
+        "Fighter"
+      ],
+      "roles": {}
+    },
+    "KogMaw": {
+      "id": 96,
+      "name": "Kog'Maw",
+      "tags": [
+        "Marksman",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "KSante": {
+      "id": 897,
+      "name": "K'Sante",
+      "tags": [
+        "Tank",
+        "Fighter"
+      ],
+      "roles": {}
+    },
+    "Leblanc": {
+      "id": 7,
+      "name": "LeBlanc",
+      "tags": [
+        "Assassin",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "LeeSin": {
+      "id": 64,
+      "name": "Lee Sin",
+      "tags": [
+        "Fighter",
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Leona": {
+      "id": 89,
+      "name": "Leona",
+      "tags": [
+        "Tank",
+        "Support"
+      ],
+      "roles": {}
+    },
+    "Lillia": {
+      "id": 876,
+      "name": "Lillia",
+      "tags": [
+        "Fighter",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Lissandra": {
+      "id": 127,
+      "name": "Lissandra",
+      "tags": [
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Locke": {
+      "id": 805,
+      "name": "Locke",
+      "tags": [
+        "Assassin",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Lucian": {
+      "id": 236,
+      "name": "Lucian",
+      "tags": [
+        "Marksman",
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Lulu": {
+      "id": 117,
+      "name": "Lulu",
+      "tags": [
+        "Support",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Lux": {
+      "id": 99,
+      "name": "Lux",
+      "tags": [
+        "Mage",
+        "Support"
+      ],
+      "roles": {}
+    },
+    "Malphite": {
+      "id": 54,
+      "name": "Malphite",
+      "tags": [
+        "Tank",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Malzahar": {
+      "id": 90,
+      "name": "Malzahar",
+      "tags": [
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Maokai": {
+      "id": 57,
+      "name": "Maokai",
+      "tags": [
+        "Tank",
+        "Support"
+      ],
+      "roles": {}
+    },
+    "MasterYi": {
+      "id": 11,
+      "name": "Master Yi",
+      "tags": [
+        "Fighter",
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Mel": {
+      "id": 800,
+      "name": "Mel",
+      "tags": [
+        "Mage",
+        "Support"
+      ],
+      "roles": {}
+    },
+    "Milio": {
+      "id": 902,
+      "name": "Milio",
+      "tags": [
+        "Support",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "MissFortune": {
+      "id": 21,
+      "name": "Miss Fortune",
+      "tags": [
+        "Marksman",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "MonkeyKing": {
+      "id": 62,
+      "name": "Wukong",
+      "tags": [
+        "Fighter",
+        "Tank"
+      ],
+      "roles": {}
+    },
+    "Mordekaiser": {
+      "id": 82,
+      "name": "Mordekaiser",
+      "tags": [
+        "Fighter",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Morgana": {
+      "id": 25,
+      "name": "Morgana",
+      "tags": [
+        "Support",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Naafiri": {
+      "id": 950,
+      "name": "Naafiri",
+      "tags": [
+        "Assassin",
+        "Fighter"
+      ],
+      "roles": {}
+    },
+    "Nami": {
+      "id": 267,
+      "name": "Nami",
+      "tags": [
+        "Support",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Nasus": {
+      "id": 75,
+      "name": "Nasus",
+      "tags": [
+        "Fighter",
+        "Tank"
+      ],
+      "roles": {}
+    },
+    "Nautilus": {
+      "id": 111,
+      "name": "Nautilus",
+      "tags": [
+        "Tank",
+        "Support"
+      ],
+      "roles": {}
+    },
+    "Neeko": {
+      "id": 518,
+      "name": "Neeko",
+      "tags": [
+        "Mage",
+        "Support"
+      ],
+      "roles": {}
+    },
+    "Nidalee": {
+      "id": 76,
+      "name": "Nidalee",
+      "tags": [
+        "Assassin",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Nilah": {
+      "id": 895,
+      "name": "Nilah",
+      "tags": [
+        "Fighter",
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Nocturne": {
+      "id": 56,
+      "name": "Nocturne",
+      "tags": [
+        "Fighter",
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Nunu": {
+      "id": 20,
+      "name": "Nunu & Willump",
+      "tags": [
+        "Tank",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Olaf": {
+      "id": 2,
+      "name": "Olaf",
+      "tags": [
+        "Fighter",
+        "Tank"
+      ],
+      "roles": {}
+    },
+    "Orianna": {
+      "id": 61,
+      "name": "Orianna",
+      "tags": [
+        "Mage",
+        "Support"
+      ],
+      "roles": {}
+    },
+    "Ornn": {
+      "id": 516,
+      "name": "Ornn",
+      "tags": [
+        "Tank"
+      ],
+      "roles": {}
+    },
+    "Pantheon": {
+      "id": 80,
+      "name": "Pantheon",
+      "tags": [
+        "Fighter",
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Poppy": {
+      "id": 78,
+      "name": "Poppy",
+      "tags": [
+        "Tank",
+        "Fighter"
+      ],
+      "roles": {}
+    },
+    "Pyke": {
+      "id": 555,
+      "name": "Pyke",
+      "tags": [
+        "Support",
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Qiyana": {
+      "id": 246,
+      "name": "Qiyana",
+      "tags": [
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Quinn": {
+      "id": 133,
+      "name": "Quinn",
+      "tags": [
+        "Marksman",
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Rakan": {
+      "id": 497,
+      "name": "Rakan",
+      "tags": [
+        "Support"
+      ],
+      "roles": {}
+    },
+    "Rammus": {
+      "id": 33,
+      "name": "Rammus",
+      "tags": [
+        "Tank"
+      ],
+      "roles": {}
+    },
+    "RekSai": {
+      "id": 421,
+      "name": "Rek'Sai",
+      "tags": [
+        "Fighter",
+        "Tank"
+      ],
+      "roles": {}
+    },
+    "Rell": {
+      "id": 526,
+      "name": "Rell",
+      "tags": [
+        "Tank",
+        "Support"
+      ],
+      "roles": {}
+    },
+    "Renata": {
+      "id": 888,
+      "name": "Renata Glasc",
+      "tags": [
+        "Support",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Renekton": {
+      "id": 58,
+      "name": "Renekton",
+      "tags": [
+        "Fighter",
+        "Tank"
+      ],
+      "roles": {}
+    },
+    "Rengar": {
+      "id": 107,
+      "name": "Rengar",
+      "tags": [
+        "Assassin",
+        "Fighter"
+      ],
+      "roles": {}
+    },
+    "Riven": {
+      "id": 92,
+      "name": "Riven",
+      "tags": [
+        "Fighter",
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Rumble": {
+      "id": 68,
+      "name": "Rumble",
+      "tags": [
+        "Fighter",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Ryze": {
+      "id": 13,
+      "name": "Ryze",
+      "tags": [
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Samira": {
+      "id": 360,
+      "name": "Samira",
+      "tags": [
+        "Marksman",
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Sejuani": {
+      "id": 113,
+      "name": "Sejuani",
+      "tags": [
+        "Tank"
+      ],
+      "roles": {}
+    },
+    "Senna": {
+      "id": 235,
+      "name": "Senna",
+      "tags": [
+        "Support",
+        "Marksman"
+      ],
+      "roles": {}
+    },
+    "Seraphine": {
+      "id": 147,
+      "name": "Seraphine",
+      "tags": [
+        "Support",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Sett": {
+      "id": 875,
+      "name": "Sett",
+      "tags": [
+        "Fighter",
+        "Tank"
+      ],
+      "roles": {}
+    },
+    "Shaco": {
+      "id": 35,
+      "name": "Shaco",
+      "tags": [
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Shen": {
+      "id": 98,
+      "name": "Shen",
+      "tags": [
+        "Tank"
+      ],
+      "roles": {}
+    },
+    "Shyvana": {
+      "id": 102,
+      "name": "Shyvana",
+      "tags": [
+        "Fighter",
+        "Tank"
+      ],
+      "roles": {}
+    },
+    "Singed": {
+      "id": 27,
+      "name": "Singed",
+      "tags": [
+        "Tank",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Sion": {
+      "id": 14,
+      "name": "Sion",
+      "tags": [
+        "Tank",
+        "Fighter"
+      ],
+      "roles": {}
+    },
+    "Sivir": {
+      "id": 15,
+      "name": "Sivir",
+      "tags": [
+        "Marksman"
+      ],
+      "roles": {}
+    },
+    "Skarner": {
+      "id": 72,
+      "name": "Skarner",
+      "tags": [
+        "Tank",
+        "Fighter"
+      ],
+      "roles": {}
+    },
+    "Smolder": {
+      "id": 901,
+      "name": "Smolder",
+      "tags": [
+        "Marksman",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Sona": {
+      "id": 37,
+      "name": "Sona",
+      "tags": [
+        "Support",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Soraka": {
+      "id": 16,
+      "name": "Soraka",
+      "tags": [
+        "Support",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Swain": {
+      "id": 50,
+      "name": "Swain",
+      "tags": [
+        "Mage",
+        "Support"
+      ],
+      "roles": {}
+    },
+    "Sylas": {
+      "id": 517,
+      "name": "Sylas",
+      "tags": [
+        "Mage",
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Syndra": {
+      "id": 134,
+      "name": "Syndra",
+      "tags": [
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "TahmKench": {
+      "id": 223,
+      "name": "Tahm Kench",
+      "tags": [
+        "Tank",
+        "Support"
+      ],
+      "roles": {}
+    },
+    "Taliyah": {
+      "id": 163,
+      "name": "Taliyah",
+      "tags": [
+        "Mage",
+        "Support"
+      ],
+      "roles": {}
+    },
+    "Talon": {
+      "id": 91,
+      "name": "Talon",
+      "tags": [
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Taric": {
+      "id": 44,
+      "name": "Taric",
+      "tags": [
+        "Support",
+        "Tank"
+      ],
+      "roles": {}
+    },
+    "Teemo": {
+      "id": 17,
+      "name": "Teemo",
+      "tags": [
+        "Marksman",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Thresh": {
+      "id": 412,
+      "name": "Thresh",
+      "tags": [
+        "Support",
+        "Tank"
+      ],
+      "roles": {}
+    },
+    "Tristana": {
+      "id": 18,
+      "name": "Tristana",
+      "tags": [
+        "Marksman",
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Trundle": {
+      "id": 48,
+      "name": "Trundle",
+      "tags": [
+        "Fighter",
+        "Tank"
+      ],
+      "roles": {}
+    },
+    "Tryndamere": {
+      "id": 23,
+      "name": "Tryndamere",
+      "tags": [
+        "Fighter",
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "TwistedFate": {
+      "id": 4,
+      "name": "Twisted Fate",
+      "tags": [
+        "Mage",
+        "Marksman"
+      ],
+      "roles": {}
+    },
+    "Twitch": {
+      "id": 29,
+      "name": "Twitch",
+      "tags": [
+        "Marksman",
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Udyr": {
+      "id": 77,
+      "name": "Udyr",
+      "tags": [
+        "Fighter",
+        "Tank"
+      ],
+      "roles": {}
+    },
+    "Urgot": {
+      "id": 6,
+      "name": "Urgot",
+      "tags": [
+        "Fighter",
+        "Tank"
+      ],
+      "roles": {}
+    },
+    "Varus": {
+      "id": 110,
+      "name": "Varus",
+      "tags": [
+        "Marksman",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Vayne": {
+      "id": 67,
+      "name": "Vayne",
+      "tags": [
+        "Marksman",
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Veigar": {
+      "id": 45,
+      "name": "Veigar",
+      "tags": [
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Velkoz": {
+      "id": 161,
+      "name": "Vel'Koz",
+      "tags": [
+        "Mage",
+        "Support"
+      ],
+      "roles": {}
+    },
+    "Vex": {
+      "id": 711,
+      "name": "Vex",
+      "tags": [
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Vi": {
+      "id": 254,
+      "name": "Vi",
+      "tags": [
+        "Fighter",
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Viego": {
+      "id": 234,
+      "name": "Viego",
+      "tags": [
+        "Fighter",
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Viktor": {
+      "id": 112,
+      "name": "Viktor",
+      "tags": [
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Vladimir": {
+      "id": 8,
+      "name": "Vladimir",
+      "tags": [
+        "Mage",
+        "Fighter"
+      ],
+      "roles": {}
+    },
+    "Volibear": {
+      "id": 106,
+      "name": "Volibear",
+      "tags": [
+        "Fighter",
+        "Tank"
+      ],
+      "roles": {}
+    },
+    "Warwick": {
+      "id": 19,
+      "name": "Warwick",
+      "tags": [
+        "Fighter",
+        "Tank"
+      ],
+      "roles": {}
+    },
+    "Xayah": {
+      "id": 498,
+      "name": "Xayah",
+      "tags": [
+        "Marksman"
+      ],
+      "roles": {}
+    },
+    "Xerath": {
+      "id": 101,
+      "name": "Xerath",
+      "tags": [
+        "Mage",
+        "Support"
+      ],
+      "roles": {}
+    },
+    "XinZhao": {
+      "id": 5,
+      "name": "Xin Zhao",
+      "tags": [
+        "Fighter",
+        "Tank"
+      ],
+      "roles": {}
+    },
+    "Yasuo": {
+      "id": 157,
+      "name": "Yasuo",
+      "tags": [
+        "Fighter",
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Yone": {
+      "id": 777,
+      "name": "Yone",
+      "tags": [
+        "Fighter",
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Yorick": {
+      "id": 83,
+      "name": "Yorick",
+      "tags": [
+        "Fighter",
+        "Tank"
+      ],
+      "roles": {}
+    },
+    "Yunara": {
+      "id": 804,
+      "name": "Yunara",
+      "tags": [
+        "Marksman"
+      ],
+      "roles": {}
+    },
+    "Yuumi": {
+      "id": 350,
+      "name": "Yuumi",
+      "tags": [
+        "Support",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Zaahen": {
+      "id": 904,
+      "name": "Zaahen",
+      "tags": [
+        "Fighter"
+      ],
+      "roles": {}
+    },
+    "Zac": {
+      "id": 154,
+      "name": "Zac",
+      "tags": [
+        "Tank",
+        "Fighter"
+      ],
+      "roles": {}
+    },
+    "Zed": {
+      "id": 238,
+      "name": "Zed",
+      "tags": [
+        "Assassin"
+      ],
+      "roles": {}
+    },
+    "Zeri": {
+      "id": 221,
+      "name": "Zeri",
+      "tags": [
+        "Marksman"
+      ],
+      "roles": {}
+    },
+    "Ziggs": {
+      "id": 115,
+      "name": "Ziggs",
+      "tags": [
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Zilean": {
+      "id": 26,
+      "name": "Zilean",
+      "tags": [
+        "Support",
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Zoe": {
+      "id": 142,
+      "name": "Zoe",
+      "tags": [
+        "Mage"
+      ],
+      "roles": {}
+    },
+    "Zyra": {
+      "id": 143,
+      "name": "Zyra",
+      "tags": [
+        "Mage",
+        "Support"
+      ],
+      "roles": {}
+    }
+  }
+}
