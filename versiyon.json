@@ -1,5 +1,6 @@
 {
-  "version": "1.0.0",
-  "downloadUrl": "https://github.com/Merkut17/LolAutoHelper-Releases/releases/download/v1.0.0/LolAutoHelper.exe",
-  "notes": "İlk sürüm yayınlandı."
+    "version":  "1.0.0",
+    "downloadUrl":  "https://github.com/Merkut17/LolAutoHelper-Releases/releases/download/v1.0.0/LolAutoHelper.exe",
+    "setupUrl":  "https://github.com/Merkut17/LolAutoHelper-Releases/releases/download/v1.0.0/Lol_Otomatik_Secim_Setup.exe",
+    "notes":  "Ilk surum ve otomatik guncelleme baglantisi yayinlandi."
 }
